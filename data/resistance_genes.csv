@@ -1,0 +1,24 @@
+gene_name,resistance_type,mechanism,confidence
+blaTEM-1,Beta-lactam,Beta-lactamase,0.95
+blaSHV-1,Beta-lactam,Beta-lactamase,0.92
+blaCTX-M-15,Beta-lactam,Beta-lactamase,0.88
+blaKPC-2,Beta-lactam,Beta-lactase,0.9
+tetA,Tetracycline,Efflux pump,0.85
+tetB,Tetracycline,Efflux pump,0.87
+tetC,Tetracycline,Efflux pump,0.83
+tetD,Tetracycline,Efflux pump,0.86
+ermA,Macrolide,Methyltransferase,0.91
+ermB,Macrolide,Methyltransferase,0.89
+ermC,Macrolide,Methyltransferase,0.93
+vanA,Glycopeptide,Vancomycin resistance,0.94
+vanB,Glycopeptide,Vancomycin resistance,0.88
+mecA,Methicillin,Penicillin binding protein,0.96
+mecC,Methicillin,Penicillin binding protein,0.87
+qnrA,Quinolone,Quinolone resistance,0.84
+qnrB,Quinolone,Quinolone resistance,0.86
+qnrS,Quinolone,Quinolone resistance,0.82
+aac(6')-Ib-cr,Aminoglycoside,Aminoglycoside acetyltransferase,0.9
+aac(3')-IIa,Aminoglycoside,Aminoglycoside acetyltransferase,0.88
+sul1,Sulfonamide,Dihydropteroate synthase,0.85
+sul2,Sulfonamide,Dihydropteroate synthase,0.87
+sul3,Sulfonamide,Dihydropteroate synthase,0.83

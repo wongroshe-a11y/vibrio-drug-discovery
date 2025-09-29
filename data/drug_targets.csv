@@ -1,0 +1,13 @@
+gene_name,function,category,essentiality,human_homology,source
+dnaA,DNA replication initiation,DNA replication,0.98,0.25,essential
+murA,UDP-N-acetylglucosamine enolpyruvyl transferase,Cell wall synthesis,0.96,0.15,essential
+ddl,D-alanine-D-alanine ligase,Cell wall synthesis,0.95,0.12,essential
+dnaC,DNA helicase loader,DNA replication,0.94,0.28,essential
+murB,UDP-N-acetylmuranic acid dehydrogenase,Cell wall synthesis,0.94,0.18,essential
+mraY,Phospho-N-acetylmuramic acid transferase,Cell wall synthesis,0.93,0.15,essential
+murC,UDP-N-acetylmuranic acid ligase,Cell wall synthesis,0.92,0.16,essential
+pbpA,Penicillin binding protein A,Cell wall synthesis,0.91,0.25,essential
+murD,UDP-N-acetylmuranic acid ligase,Cell wall synthesis,0.9,0.2,essential
+pbpB,Penicillin binding protein B,Cell wall synthesis,0.89,0.28,essential
+murE,UDP-N-acetylmuranic acid ligase,Cell wall synthesis,0.88,0.22,essential
+murF,UDP-N-acetylmuranic acid ligase,Cell wall synthesis,0.86,0.24,essential

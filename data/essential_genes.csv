@@ -1,0 +1,48 @@
+gene_name,function,category,essentiality_score,human_homology
+dnaA,DNA replication initiation,DNA replication,0.98,0.25
+dnaB,DNA helicase,DNA replication,0.96,0.3
+dnaC,DNA helicase loader,DNA replication,0.94,0.28
+dnaG,DNA primase,DNA replication,0.92,0.32
+dnaE,DNA polymerase III,DNA replication,0.95,0.35
+dnaN,DNA polymerase III,DNA replication,0.93,0.33
+gyrA,DNA gyrase A,DNA topology,0.97,0.4
+gyrB,DNA gyrase B,DNA topology,0.95,0.38
+parC,Topoisomerase IV A,DNA topology,0.93,0.42
+parE,Topoisomerase IV B,DNA topology,0.91,0.4
+rpoA,RNA polymerase alpha,Transcription,0.99,0.45
+rpoB,RNA polymerase beta,Transcription,0.98,0.5
+rpoC,RNA polymerase beta prime,Transcription,0.97,0.48
+rpoD,RNA polymerase sigma,Transcription,0.96,0.52
+rpsA,Ribosomal protein S1,Translation,0.94,0.55
+rpsB,Ribosomal protein S2,Translation,0.92,0.58
+rpsC,Ribosomal protein S3,Translation,0.9,0.56
+rpsD,Ribosomal protein S4,Translation,0.88,0.6
+rplA,Ribosomal protein L1,Translation,0.93,0.62
+rplB,Ribosomal protein L2,Translation,0.91,0.65
+rplC,Ribosomal protein L3,Translation,0.89,0.63
+rplD,Ribosomal protein L4,Translation,0.87,0.67
+murA,UDP-N-acetylglucosamine enolpyruvyl transferase,Cell wall synthesis,0.96,0.15
+murB,UDP-N-acetylmuranic acid dehydrogenase,Cell wall synthesis,0.94,0.18
+murC,UDP-N-acetylmuranic acid ligase,Cell wall synthesis,0.92,0.16
+murD,UDP-N-acetylmuranic acid ligase,Cell wall synthesis,0.9,0.2
+murE,UDP-N-acetylmuranic acid ligase,Cell wall synthesis,0.88,0.22
+murF,UDP-N-acetylmuranic acid ligase,Cell wall synthesis,0.86,0.24
+ddl,D-alanine-D-alanine ligase,Cell wall synthesis,0.95,0.12
+mraY,Phospho-N-acetylmuramic acid transferase,Cell wall synthesis,0.93,0.15
+pbpA,Penicillin binding protein A,Cell wall synthesis,0.91,0.25
+pbpB,Penicillin binding protein B,Cell wall synthesis,0.89,0.28
+pbpC,Penicillin binding protein C,Cell wall synthesis,0.87,0.3
+ftsZ,Cell division protein FtsZ,Cell division,0.98,0.35
+ftsA,Cell division protein FtsA,Cell division,0.96,0.38
+ftsI,Cell division protein FtsI,Cell division,0.94,0.4
+ftsK,Cell division protein FtsK,Cell division,0.92,0.42
+secA,Protein translocase SecA,Protein secretion,0.97,0.45
+secB,Protein translocase SecB,Protein secretion,0.95,0.48
+secD,Protein translocase SecD,Protein secretion,0.93,0.5
+secE,Protein translocase SecE,Protein secretion,0.91,0.52
+secF,Protein translocase SecF,Protein secretion,0.89,0.54
+secG,Protein translocase SecG,Protein secretion,0.87,0.56
+lepA,Protein translocase LepA,Protein secretion,0.96,0.58
+lepB,Protein translocase LepB,Protein secretion,0.94,0.6
+lepC,Protein translocase LepC,Protein secretion,0.92,0.62
+lepD,Protein translocase LepD,Protein secretion,0.9,0.64

@@ -1,0 +1,30 @@
+{
+  "targets": [
+    "dnaA",
+    "murA",
+    "ddl",
+    "dnaC",
+    "murB"
+  ],
+  "compounds": [
+    "ZINC00000001",
+    "ZINC00000002",
+    "ZINC00000003",
+    "ZINC00000004",
+    "ZINC00000005",
+    "DB00001",
+    "DB00002",
+    "DB00003",
+    "DB00004",
+    "DB00005",
+    "NAT001",
+    "NAT002",
+    "NAT003",
+    "NAT004",
+    "NAT005"
+  ],
+  "docking_software": "AutoDock Vina",
+  "grid_size": 20,
+  "exhaustiveness": 8,
+  "energy_range": 3
+}

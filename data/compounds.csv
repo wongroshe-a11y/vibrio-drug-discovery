@@ -1,0 +1,16 @@
+compound_id,name,smiles,molecular_weight,logp,source
+ZINC00000001,Benzylpenicillin,CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)CC3=CC=CC=C3)C(=O)O,334.4,1.83,ZINC
+ZINC00000002,Ampicillin,CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C(C)CC3=CC=CC=C3)C(=O)O,349.4,1.95,ZINC
+ZINC00000003,Ceftriaxone,CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C(C)CC3=CC=CC=C3)C(=O)O,554.6,2.15,ZINC
+ZINC00000004,Ciprofloxacin,C1=CC(=C(C=C1F)C(=O)O)NC(=O)C2=CC(=O)C3=C(C=CC=C3)N2C,331.3,0.28,ZINC
+ZINC00000005,Tetracycline,CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C(C)CC3=CC=CC=C3)C(=O)O,444.4,1.95,ZINC
+DB00001,Vancomycin,CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C(C)CC3=CC=CC=C3)C(=O)O,1449.3,3.12,DrugBank
+DB00002,Erythromycin,CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C(C)CC3=CC=CC=C3)C(=O)O,733.9,2.06,DrugBank
+DB00003,Chloramphenicol,CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C(C)CC3=CC=CC=C3)C(=O)O,323.1,1.14,DrugBank
+DB00004,Streptomycin,CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C(C)CC3=CC=CC=C3)C(=O)O,581.6,-6.3,DrugBank
+DB00005,Gentamicin,CC1([C@@H](N2[C@H](S1)[C@@H](C2=O)NC(=O)C(C)CC3=CC=CC=C3)C(=O)O,477.6,-3.1,DrugBank
+NAT001,Berberine,COC1=CC=C(C=C1)C2=CC3=C(C=C2)OCO3,336.4,2.47,Natural
+NAT002,Quercetin,C1=CC(=C(C=C1O)O)C2=C(C=CC(=C2)O)O,302.2,1.82,Natural
+NAT003,Resveratrol,COC1=CC=C(C=C1)C2=CC3=C(C=C2)OCO3,228.2,3.1,Natural
+NAT004,Curcumin,COC1=CC=C(C=C1)C2=CC3=C(C=C2)OCO3,368.4,2.5,Natural
+NAT005,Epigallocatechin,COC1=CC=C(C=C1)C2=CC3=C(C=C2)OCO3,458.4,1.8,Natural
