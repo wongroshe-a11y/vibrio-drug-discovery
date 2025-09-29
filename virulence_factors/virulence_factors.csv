@@ -1,0 +1,24 @@
+gene_name,function,category,essentiality,human_homology
+vvhA,Hemolysin,Cytotoxin,Non-essential,0.15
+vvpE,Elastase,Protease,Non-essential,0.12
+vvpA,Protease A,Protease,Non-essential,0.18
+vvpB,Protease B,Protease,Non-essential,0.2
+vvpC,Protease C,Protease,Non-essential,0.16
+vvpD,Protease D,Protease,Non-essential,0.14
+rtxA,RTX toxin A,RTX toxin,Essential,0.08
+rtxB,RTX toxin B,RTX toxin,Essential,0.1
+rtxC,RTX toxin C,RTX toxin,Essential,0.09
+rtxD,RTX toxin D,RTX toxin,Essential,0.11
+rtxE,RTX toxin E,RTX toxin,Essential,0.07
+vcpA,Vibrio cholerae protease A,Protease,Non-essential,0.25
+vcpB,Vibrio cholerae protease B,Protease,Non-essential,0.22
+vcpC,Vibrio cholerae protease C,Protease,Non-essential,0.28
+ompU,Outer membrane protein U,Outer membrane,Essential,0.35
+ompK,Outer membrane protein K,Outer membrane,Essential,0.4
+ompW,Outer membrane protein W,Outer membrane,Essential,0.38
+flaA,Flagellin A,Motility,Non-essential,0.3
+flaB,Flagellin B,Motility,Non-essential,0.32
+flaC,Flagellin C,Motility,Non-essential,0.29
+toxR,ToxR regulator,Regulation,Essential,0.45
+toxS,ToxS sensor,Regulation,Essential,0.5
+toxT,ToxT regulator,Regulation,Essential,0.48
