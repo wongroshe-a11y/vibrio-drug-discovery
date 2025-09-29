@@ -80,10 +80,6 @@ vibrio_analysis/
 ├── molecular_docking/             # Molecular docking data (15 compounds)
 ├── visualizations/                # Visualization results (5 charts)
 ├── analysis_report.md             # Analysis report
-├── 导师汇报_完整版.md             # Complete mentor report (Chinese)
-├── 导师问答完整版.md              # Mentor Q&A (Chinese)
-├── 必需性和人类同源性定义说明.md   # Essentiality and homology definitions (Chinese)
-├── 最终项目总结.md                # Final project summary (Chinese)
 └── README.md                      # This file
 ```
 
